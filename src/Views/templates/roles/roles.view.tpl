@@ -1,0 +1,7 @@
+<section class="ww-wrap"><div class="ww-top"><span class="ww-eyebrow">MELVINSTORE / SEGURIDAD</span><h1>Roles</h1><p>Administración de roles del portal.</p></div>
+{{if error}}<div class="ww-alert">{{error}}</div>{{endif error}}
+{{if saved}}<div class="ww-success">Operación realizada correctamente.</div>{{endif saved}}
+<div class="ww-toolbar"><form action="index.php" method="GET" class="ww-filters"><input type="hidden" name="page" value="Roles_Roles"/><input type="search" name="search" value="{{search}}" placeholder="Buscar..."/><select name="status"><option value="">Todos los estados</option><option value="ACT" {{status_act}}>Activos</option><option value="INA" {{status_ina}}>Inactivos</option></select><button type="submit" class="ww-btn">Filtrar</button></form><a class="ww-btn" href="index.php?page=Roles_Rol&mode=INS">+ Nuevo rol</a></div>
+<div class="ww-table-wrap"><table class="ww-table"><thead><tr><th>Código</th><th>Descripción</th><th>Estado</th><th>Acciones</th></tr></thead><tbody>
+{{foreach items}}<tr><td>{{rolescod}}</td><td>{{rolesdsc}}</td><td>{{statusLabel}}</td><td><a href="index.php?page=Roles_Rol&mode=DSP&id={{idUrl}}">Detalles</a> · <a href="index.php?page=Roles_Rol&mode=UPD&id={{idUrl}}">Editar</a> · <a href="index.php?page=Roles_Rol&mode=DEL&id={{idUrl}}">Eliminar</a></td></tr>{{endfor items}}
+</tbody></table>{{ifnot hasItems}}<p class="ww-empty">No hay registros para mostrar.</p>{{endifnot hasItems}}</div></section>

@@ -1,0 +1,19 @@
+<section class="ww-wrap">
+  <div class="ww-top"><span class="ww-eyebrow">MELVINSTORE / ADMINISTRACIÓN</span><h1>{{FormTitle}}</h1><p>Administración del inventario tecnológico</p></div>
+  {{if isDelete}}<div class="ww-alert">¿Está seguro de que desea eliminar este producto? Esta acción no se puede deshacer.</div>{{endif isDelete}}
+  <form action="index.php?page=Products_Product&mode={{mode}}&productId={{productId}}" method="POST" class="ww-panel">
+    <input type="hidden" name="token" value="{{product_xss_token}}" />
+    <div class="ww-field"><label for="productIdD">Código</label><input id="productIdD" value="{{productId}}" readonly /></div>
+    <div class="ww-field"><label for="productName">Nombre del producto</label><input required maxlength="150" {{readonly}} type="text" name="productName" id="productName" placeholder="Ej. Laptop Gamer" value="{{productName}}" /><small class="ww-error">{{productName_error}}</small></div>
+    <div class="ww-field"><label for="productDescription">Descripción</label><textarea required {{readonly}} name="productDescription" id="productDescription" rows="4" placeholder="Características del producto">{{productDescription}}</textarea><small class="ww-error">{{productDescription_error}}</small></div>
+    <div class="ww-field"><label for="productBrand">Marca</label><input maxlength="100" {{readonly}} type="text" name="productBrand" id="productBrand" value="{{productBrand}}" placeholder="Ej. Samsung" /><small class="ww-error">{{productBrand_error}}</small></div>
+    <div class="ww-field"><label for="productModel">Modelo</label><input maxlength="100" {{readonly}} type="text" name="productModel" id="productModel" value="{{productModel}}" placeholder="Ej. Galaxy S24" /><small class="ww-error">{{productModel_error}}</small></div>
+    <div class="ww-field"><label for="productCategory">Categoría</label><input maxlength="100" {{readonly}} type="text" name="productCategory" id="productCategory" value="{{productCategory}}" placeholder="Ej. Smartphones" /><small class="ww-error">{{productCategory_error}}</small></div>
+    <div class="ww-field"><label for="productWarranty">Garantía</label><input maxlength="100" {{readonly}} type="text" name="productWarranty" id="productWarranty" value="{{productWarranty}}" placeholder="Ej. 12 meses" /><small class="ww-error">{{productWarranty_error}}</small></div>
+    <div class="ww-field"><label for="productSpecifications">Especificaciones técnicas</label><textarea {{readonly}} name="productSpecifications" id="productSpecifications" rows="6" maxlength="5000" placeholder="Procesador, memoria, almacenamiento, conectividad, dimensiones...">{{productSpecifications}}</textarea><small class="ww-error">{{productSpecifications_error}}</small></div>
+    <div class="ww-field"><label for="productPrice">Precio (L)</label><input required min="0.01" step="0.01" {{readonly}} type="number" name="productPrice" id="productPrice" value="{{productPrice}}" /><small class="ww-error">{{productPrice_error}}</small></div>
+    <div class="ww-field"><label for="productImgUrl">URL de imagen</label><input required {{readonly}} type="url" name="productImgUrl" id="productImgUrl" placeholder="https://..." value="{{productImgUrl}}" /><small class="ww-error">{{productImgUrl_error}}</small></div>
+    <div class="ww-field"><label for="productStatus">Estado del producto</label><select name="productStatus" id="productStatus" {{disableFields}}><option value="ACT" {{productStatus_act}}>Activo</option><option value="INA" {{productStatus_ina}}>Inactivo</option></select><small class="ww-error">{{productStatus_error}}</small></div>
+    <div class="ww-actions">{{if showCommitBtn}}<button class="ww-btn" type="submit">Confirmar</button>{{endif showCommitBtn}}<a class="ww-btn ww-secondary" href="index.php?page=Products_Products">{{if showCommitBtn}}Cancelar{{endif showCommitBtn}}{{ifnot showCommitBtn}}Regresar{{endifnot showCommitBtn}}</a></div>
+  </form>
+</section>

@@ -1,0 +1,56 @@
+{
+  "public": [
+    {
+      "id": "Menu_StoreCatalog",
+      "nav_url": "index.php?page=Store_Catalog",
+      "nav_label": "Tienda"
+    },
+    {
+      "id": "Menu_Cart",
+      "nav_url": "index.php?page=Cart_Cart",
+      "nav_label": "Mi carretilla"
+    },
+    {
+      "id": "Menu_SignIn",
+      "nav_url": "index.php?page=Sec_Login",
+      "nav_label": "<i class=\"fas fa-sign-in-alt\"></i>&nbsp;Iniciar Sesión"
+    },
+    {
+      "id": "Menu_SignUp",
+      "nav_url": "index.php?page=Sec_Register",
+      "nav_label": "<i class=\"fas fa-sign-in-alt\"></i>&nbsp;Crear Cuenta"
+    }
+  ],
+  "private": [
+    {
+      "id": "Menu_AdminDashboard",
+      "nav_url": "index.php?page=Admin_Dashboard",
+      "nav_label": "Panel administrativo"
+    },
+    {
+      "id": "Menu_AdminOrders",
+      "nav_url": "index.php?page=Admin_Orders",
+      "nav_label": "Gestionar pedidos"
+    },
+    {
+      "id": "Menu_RoleFunctions",
+      "nav_url": "index.php?page=Security_RoleFunctions",
+      "nav_label": "Funciones por Rol"
+    },
+    {
+      "id": "Menu_UserRoles",
+      "nav_url": "index.php?page=Security_UserRoles",
+      "nav_label": "Roles por Usuario"
+    },
+    {
+      "id": "Menu_PaymentCheckout",
+      "nav_url": "index.php?page=Checkout_Checkout",
+      "nav_label": "Carretilla de Compra"
+    },
+    {
+      "id": "Menu_ProductsAdmin",
+      "nav_url": "index.php?page=Products_Products",
+      "nav_label": "Administrar productos"
+    }
+  ]
+}
